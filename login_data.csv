@@ -1,0 +1,11 @@
+hour,failed_attempts,anomaly,score,country,country_code
+12.29,5,Anomaly,-0.166,India,2
+4.14,3,Anomaly,-0.156,India,2
+18.57,3,Anomaly,-0.126,Germany,1
+20.16,1,Anomaly,-0.116,Japan,3
+16.56,4,Anomaly,-0.105,India,2
+19.38,1,Anomaly,-0.092,USA,4
+15.42,4,Anomaly,-0.091,France,0
+6.24,3,Anomaly,-0.067,Germany,1
+6.12,0,Anomaly,-0.056,France,0
+10.06,3,Anomaly,-0.047,USA,4

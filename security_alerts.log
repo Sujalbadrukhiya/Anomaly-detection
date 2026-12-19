@@ -1,0 +1,16 @@
+=== SECURITY ALERT LOG ===
+Time, Country, Hour, FailedAttempts, Type
+2025-10-23 15:14:40.699765, India, 3.63, 4, Anomaly
+2025-10-27 20:18:48 | ALERT START | overall=59.5% >= threshold=50% | top=Japan(62.7%), India(61.5%), France(58.7%)
+2025-10-28 14:56:45 | ALERT START | overall=59.5% >= threshold=50% | top=Japan(62.7%), India(61.5%), France(58.7%)
+2025-10-28 14:56:55 | ALERT END   | overall=43.0% < threshold=50%
+2025-10-28 14:56:58 | ALERT START | overall=59.5% >= threshold=50% | top=Japan(62.7%), India(61.5%), France(58.7%)
+2025-10-28 14:59:41 | ALERT END   | overall=32.0% < threshold=35%
+2025-10-28 15:11:25 | ALERT START | overall=45.3% >= threshold=45% | top=Japan(48.2%), India(45.6%), USA(45.2%)
+2025-10-28 15:11:30 | ALERT END   | overall=43.7% < threshold=45%
+2026-12-19 14:23:34 | ALERT START | overall=54.2% >= threshold=50% | top=India(55.9%), France(55.4%), USA(55.2%)
+2026-12-19 14:23:57 | ALERT END   | overall=34.1% < threshold=50%
+2026-12-19 14:23:58 | ALERT START | overall=54.2% >= threshold=50% | top=India(55.9%), France(55.4%), USA(55.2%)
+2026-12-19 14:23:59 | ALERT END   | overall=29.5% < threshold=50%
+2026-12-19 14:24:02 | ALERT START | overall=29.5% >= threshold=25% | top=India(31.0%), Japan(30.4%), USA(29.6%)
+2026-12-19 14:24:05 | ALERT END   | overall=29.5% < threshold=70%
